@@ -2,9 +2,11 @@
 
 Authors: [Tamal K. Dey](https://www.cs.purdue.edu/homes/tamaldey/) and [Raphaël Tinarrage](https://raphaeltinarrage.github.io/)
 
-Compute the persistent homology of an integer matrix or a simplicial filtration over all fields at once. 
+Code for our preprint [arXiv:2611.35324](https://arxiv.org/abs/2611.35324).
 
-Given a simplicial filtration, the package can build the usual persistent homology module as well as the associated tensor and free modules.
+The package computes persistent homology over *all fields* simultaneously, taking an integer matrix $D$ or a simplicial filtration $K^\bullet=(K^t)_{t=0}^N$ as input.
+
+For a simplicial filtration, it can build the usual *persistent homology module* $H_d(K^\bullet;\mathbb{F}_p)$, as well as the associated *tensor persistence module* $H_d(K^\bullet;\mathbb{Z})\otimes\mathbb{F}_p$, and *free persistence module* $H_d^\mathrm{free}(K^\bullet;\mathbb{Z})\otimes\mathbb{F}_p$.
 
 The core code is in `C++`.
 It uses `GMP` for exact arithmetic and `FLINT` for prime factorization.
